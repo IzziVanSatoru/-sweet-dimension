@@ -1,0 +1,41 @@
+@import "tailwindcss";
+:root {
+  --pocky-red: #E60012;
+  --chocolate-brown: #4A2C17;
+  --cream-white: #FFF8E7;
+
+  --holo-blue: #00C2FF;
+  --soft-cyan: #B6FFFF;
+  --lavender-light: #E4D7FF;
+  --galaxy-purple: #7E57C2;
+
+  --strawberry-pink: #FF7EA8;
+  --gold-accent: #FFD369;
+
+  --dark-cocoa: #2A1A0E;
+  --white-mist-overlay: rgba(255, 255, 255, 0.2);
+  --ambient-shadow: rgba(0, 0, 0, 0.4);
+
+  --gradient-sweet-spectrum: linear-gradient(90deg, #FF7EA8 0%, #FFD369 50%, #B6FFFF 100%);
+  --gradient-galaxy-candy: linear-gradient(135deg, #E60012 0%, #7E57C2 50%, #00C2FF 100%);
+
+  --ambient-light: rgba(182, 255, 255, 0.6);
+  --highlight-active: #FFD369;
+  --backlight-cinematic: linear-gradient(to bottom, #00C2FF, transparent);
+  --depth-blur: rgba(228, 215, 255, 0.3);
+
+  --headline-color: #FFF8E7;
+  --headline-outline: #FFD369;
+  --subtitle-color-alt1: #FF7EA8;
+  --subtitle-color-alt2: #B6FFFF;
+  --body-text-color: #FFF8E7;
+  --body-background: #2A1A0E;
+  --small-label-alt1: #FFD369;
+  --small-label-alt2: #00C2FF;
+
+  --hero-intro-colors: #E60012, #FFD369, #B6FFFF;
+  --portal-of-flavor-colors: #4A2C17, #E4D7FF, #7E57C2;
+  --sweet-stage-colors: #00C2FF, #FF7EA8, #FFD369;
+  --creation-hall-colors: #7E57C2, #FFD369, #FFF8E7;
+  --sweet-finale-colors: #2A1A0E, #B6FFFF, #FFF8E7;
+}
